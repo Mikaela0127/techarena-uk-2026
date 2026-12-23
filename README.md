@@ -2,6 +2,9 @@
 
 My work for the Huawei Tech Arena UK 2026 challenge, as a member and captain of team Hachimi Mambo.
 
+**Result: 4th place overall of 90 ranked teams**, as Team Captain of Hachimi Mambo. 3rd in the Stage 1 automated
+scoring, and the design was presented to Huawei openJiuwen experts at the online award ceremony on 7 December 2026.
+
 The task: write agent Skills (Markdown instructions, optional scripts) for a JiuwenSwarm agent that plays a
 48-month workplace simulator through MCP tools. Each game ends with a score built from level, wealth,
 health and dignity, skill, risk control and network; a career can end early through repeated poor reviews,
@@ -50,8 +53,9 @@ Official scores:
 | 3 | v21d (`round3-submission/`) | 75.08 |
 
 In the Stage 1 ranking published on 4 November 2026, which takes each team's best round, the team was 3rd of
-90 ranked teams (227 registered) and qualified for expert review as one of the top ten. Final results are due at
-the online ceremony in late November 2026.
+90 ranked teams (227 registered) and qualified for expert review as one of the top ten. In the final ranking,
+announced at the online award ceremony on 7 December 2026 (70% Stage 1, 30% expert review of the submitted
+package), the team placed 4th with 77.31 (Stage 1 75.08, expert review 82.50).
 
 The official 75.08 is a composite: 80% of the mean of three official runs, plus 10% Skill quality and 10% token
 efficiency. The local figures below are single-game scores under different conditions, so the two are not directly
