@@ -1,5 +1,7 @@
 # Huawei Tech Arena UK 2026: Career Survival Agent
 
+[![Star this project](https://img.shields.io/badge/Star_this_project-f0b429?style=for-the-badge&logo=github&logoColor=1f2328)](https://github.com/Mikaela0127/techarena-uk-2026)
+
 My work for the Huawei Tech Arena UK 2026 challenge, as a member and captain of team Hachimi Mambo.
 
 **Result: 4th place overall of 90 ranked teams**, as Team Captain of Hachimi Mambo. 3rd in the Stage 1 automated
